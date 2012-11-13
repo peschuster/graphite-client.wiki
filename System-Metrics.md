@@ -100,6 +100,7 @@ Show all performance counters for category "Processor" and instance "_Total":
 
  - `interval` - the interval in seconds this metric should be read/reported (defaults to 30 seconds).
  - `sampling` - for *StatsD counter* types to sample values before submission (reduces number of submitted packets, see [http://github.com/etsy/statsd](http://github.com/etsy/statsd#sampling) for more details)
+ - `retry` - retry creation counter listener, if it fails on start (`true` or `false`).
 
 ## Event log
 
