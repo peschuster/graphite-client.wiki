@@ -154,20 +154,23 @@ The application pool names must be specified in `PerfCounterMonitor.exe.config`:
     <appPool>
       <add key="admin.appPool.default" appPoolName="DefaultApplicationPool" workingSet="true"
         type="gauge" target="statsd" />
-      <add key="admin.appPool.asp4" appPoolName="ASP.NET v4.0" workingSet="true"
+      <add key="admin.appPool.asp4" appPoolName="ASP.NET v4.0" category="process" counter="Working Set"
         type="gauge" target="statsd" />
     </appPool>
 
+As seen in the example the AppPool listeners can be configured in two different ways: through the "shortcut" `workingSet="true"` or by specifying a category and a counter manually.
+
 #### Configuration options
 
-**Optional**
+**Required**
 
  - `key` - the metric key.
  - `appPoolName` - the application pool name.
- - `workingSet` - must be `true`.
  - `type` - the metric type (`counter`, `timing` or `gauge`).
  - `target` - the monitoring target (`statsd` or `graphite`).
-
 **Optional**
 
  - `interval` - the interval in seconds this metric should be read/reported (defaults to `30` seconds).
+ - `workingSet` - must be `true` to act as a shortcut for `Process\Working Set`.
+ - `category` - the performance counter category name (usually this should be "Process", by because the AppPool name is resolved to a process id/name.
+ - `counter` - the performance counter name.
