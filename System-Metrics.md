@@ -168,6 +168,7 @@ As seen in the example the AppPool listeners can be configured in two different 
  - `appPoolName` - the application pool name.
  - `type` - the metric type (`counter`, `timing` or `gauge`).
  - `target` - the monitoring target (`statsd` or `graphite`).
+
 **Optional**
 
  - `interval` - the interval in seconds this metric should be read/reported (defaults to `30` seconds).
