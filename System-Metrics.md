@@ -10,7 +10,7 @@ Besides profiling and instrumenting your code manually you can report various sy
  - Event log
  - IIS Application Pools
 
-All settings for `Graphite.System` can be changed and configured in the `PerfCounterMonitor.exe.config` file.
+All settings for `Graphite.System` can be changed and configured in the `PerfCounterMonitor.exe.config` file. The [graphite-client-config-gen](https://github.com/leinad13/graphite-client-config-gen) tool can help generate a configuration file.
 
 ## Installation and Usage
 
